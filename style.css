@@ -1,0 +1,43 @@
+/* Estilo Geral */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Estilo do Menu */
+nav {
+    background: #333;
+    color: #ea79b9;
+    padding: 10px;
+    position: sticky; /* Deixa o menu preso no topo */
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #a90750;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Estilo das Seções */
+section {
+    padding: 60px 20px;
+    margin: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgb(187, 48, 118);
+}
+
+h2 {
+    color: #e04394;
+}

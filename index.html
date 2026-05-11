@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio da Larissa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <section id="sobre">
+        <h2>Sobre mim</h2>
+        <p>Olá! Meu nome é Larissa e este é meu portfólio. Sou estudante de Ciência de Dados e apaixonada por tecnologia.</p>
+        <p>Além dos estudos, eu amo desenhar e cantar, atividades que exercitam minha criatividade e me ajudam a ver o mundo de uma forma mais artística.</p>
+    </section>
+
+    <section id="formacao">
+        <h2>Formação</h2>
+        <p>Uninter, Tecnólogo em Ciências de Dados</p>
+        <p>Fundação Bradesco, Projetos de Sistemas de TI</p>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portfólio</h2>
+        <p>Atualmente desenvolvendo este portfólio em HTML, CSS e JavaScript para a disciplina de Desenvolvimento Web.</p>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Meu e-mail: larissaalves3155@gmail.com</p>
+
+        <form id="meuFormulario">
+            <label for="nome">Seu Nome:</label><br>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required><br><br>
+
+            <label for="email">Seu E-mail:</label><br>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required><br><br>
+
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui" required></textarea><br><br>
+
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+        
+        <div id="statusMensagem"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
